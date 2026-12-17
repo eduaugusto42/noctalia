@@ -1,0 +1,30 @@
+[theme]
+# Noctalia Settings (settings.toml) wins over these values; keep them mirrored
+# with the active selection so the dotfile layer stays meaningful.
+source           = "community"
+community_palette = "Vesper"
+wallpaper_scheme = "m3-content"
+terminal_colors  = "palette"
+
+[theme.templates]
+enable_builtin_templates = true
+builtin_ids = ["kitty", "hyprland", "gtk3", "gtk4", "btop", "qt"]
+
+enable_community_templates = true
+community_ids = ["neovim", "opencode", "starship"]
+
+# Custom templates for apps without a catalog entry.
+[theme.templates.user.dircolors]
+input_path  = "$XDG_CONFIG_HOME/noctalia/templates/dircolors"
+output_path = "$XDG_CONFIG_HOME/noctalia/generated/dircolors"
+
+[theme.templates.user.fastfetch]
+input_path  = "$XDG_CONFIG_HOME/noctalia/templates/fastfetch.jsonc"
+output_path = "$XDG_CONFIG_HOME/fastfetch/config.jsonc"
+
+# Nautilus: 75% surfaces (same as kitty) plus a live reload after each palette.
+[theme.templates.user.nautilus]
+input_path  = "$XDG_CONFIG_HOME/noctalia/templates/nautilus.css"
+output_path = "$XDG_CONFIG_HOME/gtk-4.0/noctalia-nautilus.css"
+post_hook   = "$HOME/.config/noctalia/hooks/reload-nautilus.sh"
+hook_async  = false

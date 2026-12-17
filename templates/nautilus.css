@@ -1,0 +1,20 @@
+/*
+* Nautilus transparency for Noctalia.
+* Edit this template, not the generated noctalia-nautilus.css.
+*
+* Kitty uses background_opacity 0.75, so every Nautilus surface below uses
+* the same 75% alpha. Use .rgba tokens here: set_alpha is ignored on .hex.
+* GTK 4.24 only asks the compositor for backdrop blur when a backdrop-filter
+* is present, hence the blur on the window itself.
+*/
+
+window.nautilus-window {
+    background-color: {{ colors.surface.default.rgba | set_alpha 0.75 }};
+    backdrop-filter: blur(30px);
+}
+
+.nautilus-window .sidebar-pane {
+    background-color: {surface_container.default.rgba | set_alpha 0.75 }};
+    background-image: none;
+}
+
