@@ -1,0 +1,7 @@
+[theme_templates]
+applied_builtin_ids = "btop gtk3 gtk4 hyprland kitty qt"
+applied_community_ids = "neovim opencode starship"
+
+[wallpaper_panel]
+flatten = true
+sort = "name_asc"

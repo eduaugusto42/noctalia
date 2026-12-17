@@ -1,0 +1,9 @@
+# Generated theme outputs
+generated/
+*.tmp
+
+# Editor and OS files
+*.swp
+*.swo
+*~
+.DS_Store

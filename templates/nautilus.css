@@ -14,7 +14,6 @@ window.nautilus-window {
 }
 
 .nautilus-window .sidebar-pane {
-    background-color: {surface_container.default.rgba | set_alpha 0.75 }};
+    background-color: {{ colors.surface_container.default.rgba | set_alpha 0.75 }};
     background-image: none;
 }
-

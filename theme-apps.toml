@@ -1,8 +1,7 @@
 [theme]
 # Noctalia Settings (settings.toml) wins over these values; keep them mirrored
 # with the active selection so the dotfile layer stays meaningful.
-source           = "community"
-community_palette = "Vesper"
+source           = "wallpaper"
 wallpaper_scheme = "m3-content"
 terminal_colors  = "palette"
 

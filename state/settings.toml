@@ -1,0 +1,22 @@
+config_version = 20
+
+[brightness]
+enable_scheduled_brightness = true
+
+[location]
+auto_locate = true
+custom_schedule = true
+sunrise = "07:00"
+sunset = "18:00"
+
+[nightlight]
+enabled = true
+force = false
+temperature_day = 6500
+temperature_night = 3000
+
+[theme]
+builtin = "Noctalia"
+mode = "dark"
+source = "wallpaper"
+wallpaper_scheme = "m3-content"
